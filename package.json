@@ -1,17 +1,31 @@
 {
-  "name": "offre-linkedin-scaffold",
+  "name": "offre-linkedin",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "db:generate": "prisma generate",
+    "db:push": "prisma db push",
+    "db:migrate": "prisma migrate dev",
+    "db:studio": "prisma studio",
+    "ingest": "tsx scripts/ingest.ts",
+    "retag": "tsx scripts/retag.ts",
+    "retag:dry": "tsx scripts/retag.ts --dry-run"
   },
   "dependencies": {
+    "@google/genai": "^2.1.0",
+    "@prisma/client": "^6.0.0",
+    "@react-pdf/renderer": "^4.3.0",
+    "date-fns": "^4.1.0",
+    "dotenv": "^16.4.5",
+    "googleapis": "^144.0.0",
     "next": "16.2.6",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "zod": "^3.23.8"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
@@ -20,7 +34,9 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.6",
+    "prisma": "^6.0.0",
     "tailwindcss": "^4",
+    "tsx": "^4.19.2",
     "typescript": "^5"
   }
 }

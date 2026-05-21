@@ -1,0 +1,76 @@
+import type { SkillCategory } from "./types";
+
+export const skills: SkillCategory[] = [
+  {
+    name: "Back-end Development",
+    skills: [
+      "Node.js",
+      "NestJS",
+      "Express.js",
+      "Spring Boot",
+      "REST API",
+      "GraphQL",
+      "PostgreSQL",
+      "MongoDB",
+      "Redis",
+      "TypeORM",
+    ],
+    icon: "backend",
+  },
+  {
+    name: "Front-end Development",
+    skills: [
+      "React.js",
+      "Next.js",
+      "React Native",
+      "TypeScript",
+      "React Query",
+      "HTML5/CSS3",
+      "Tailwind CSS",
+      "Redux",
+    ],
+    icon: "frontend",
+  },
+  {
+    name: "DevOps & Cloud",
+    skills: [
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "Terraform",
+      "Ansible",
+      "Jenkins",
+      "GitLab CI/CD",
+      "Linux",
+    ],
+    icon: "devops",
+  },
+  {
+    name: "Quality & Architecture",
+    skills: [
+      "Jest",
+      "TDD",
+      "Clean Architecture",
+      "Microservices",
+      "Design Patterns",
+      "Swagger/OpenAPI",
+      "SonarQube",
+      "Cypress",
+    ],
+    icon: "quality",
+  },
+  {
+    name: "Soft Skills",
+    skills: [
+      "Technical Leadership",
+      "Team Mentoring",
+      "Agile/Scrum",
+      "Problem Solving",
+      "Communication",
+      "Project Management",
+      "Stakeholder Management",
+      "Continuous Learning",
+    ],
+    icon: "soft",
+  },
+];
